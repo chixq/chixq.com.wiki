@@ -1,1 +1,1 @@
-[[Home]] *|* [[About|Home]] *|* Copyright &copy; 2014-2014 Geeks Coffee Ltd
+[[Home]] *|* [Tech Blog][http://chixq.com] *|* [Twitter @chisexna][https://twitter.com/chisexna] *|* Copyright &copy; 2014-2014 Geeks Coffee Ltd
