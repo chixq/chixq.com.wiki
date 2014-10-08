@@ -33,7 +33,7 @@ Welcome to Kris' personal knowledge base (PKB).
 * "Drawing from the Right Side of Your Brain." A book not only teaching you how to draw but teaching you how to think and treat the world.
 
 
-
+***
 I am a junior researcher at Samsung Research Centre, my work covers mainly on DevOps, Intelligence Computing platform, Continuous Integration and some relevant technology.
 
 Using github-wiki as PKB is aspired by [Designing a Personal Knowledgebase][pkb]
