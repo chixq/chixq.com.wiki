@@ -2,12 +2,21 @@ Welcome to Kris' personal knowledge base (PKB).
 ## DevOps
 * Openstack
   - [Finding Your Way Around The OpenStack Ecosystem: 10 Names To Know][10openstack]
+  - horizon, Openstack Cloud Management Web GUI
+  - taskFlow, A library to complete workflows/tasks in HA manner
+  - keystone, authentication, authorization and service discovery mechanisms via HTTP
 * Cloudstack
 * Scalr
-  - Scalr Webhook Engine
+  - Scalr Webhook Mechanism
 * CI Tools
   - Travis CI
   - Jenkins
+* Monitor
+  - statsD
+  - graphite
+  - kafka + zookeeper
+  - elastic search
+  - openTBTD
 * Heroku
   - [Heroku API Design Guide][rest-api]
 
@@ -24,13 +33,28 @@ Welcome to Kris' personal knowledge base (PKB).
 ## Linux
 * Vim
   - [Learn Vim Progressively][learnvim]
+  - Vim vundle plugin management
+* tmux
+* oh-my-zsh
+* dotfile B/R
+* ssh & sshrc
+* Useful tools
+* CmdLine tips
+
+## Networking
+* "Http 权威指南"
+* ssl
 
 ## Nginx
+* Load balance on Https
 * Oauth
 * [[Reverse Proxy (反代)| Nginx Reverse Proxy (with example)]]
 
 ## Design
 * "Drawing from the Right Side of Your Brain." A book not only teaching you how to draw but teaching you how to think and treat the world.
+* Google polymer
+* Bootstrap 3 Material Design
+* Stripe， better payment interface
 
 
 ***
