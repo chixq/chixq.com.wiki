@@ -27,7 +27,7 @@ Welcome to Kris' personal knowledge base (PKB).
 
 ## Nginx
 * Oauth
-* Reverse Proxy (反代) [link][nginx-reverse]
+* Reverse Proxy (反代) [link][Nginx Reverse Proxy (with example)]
 
 ## Design
 * "Drawing from the Right Side of Your Brain." A book not only teaching you how to draw but teaching you how to think and treat the world.
@@ -47,4 +47,3 @@ Using github-wiki as PKB is aspired by [Designing a Personal Knowledgebase][pkb]
 [py-cut]: https://github.com/antiboredom/videogrep
 [py-cli2gui]: https://github.com/chriskiehl/Gooey
 [py-kivy]: http://kivy.org/#home
-[nginx-reverse]: 
