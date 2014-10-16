@@ -43,7 +43,10 @@ Welcome to Kris' personal knowledge base (PKB).
 
 ## Networking
 * "Http 权威指南"
-* ssl
+* SSL
+  - [[SSL and CA]]
+  - [[How does SSL/TLS work? | how_ssl_works ]]
+  - [[How does a ROOT CA verify a signature | how_ca_verify ]]
 
 ## Nginx
 * Load balance on Https
@@ -71,3 +74,5 @@ Using github-wiki as PKB is aspired by [Designing a Personal Knowledgebase][pkb]
 [py-cut]: https://github.com/antiboredom/videogrep
 [py-cli2gui]: https://github.com/chriskiehl/Gooey
 [py-kivy]: http://kivy.org/#home
+[how_ssl_works]: http://security.stackexchange.com/questions/20803/how-does-ssl-tls-work
+[how_ca_verify]: http://stackoverflow.com/questions/589622/ssl-question-how-does-a-root-ca-verify-a-signature
