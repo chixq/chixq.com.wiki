@@ -55,9 +55,9 @@ Welcome to Kris' personal knowledge base (PKB).
 
 ## Design
 * "Drawing from the Right Side of Your Brain." A book not only teaching you how to draw but teaching you how to think and treat the world.
-* Google polymer
-* Bootstrap 3 Material Design
-* Stripe， better payment interface
+* [Google polymer][polymer]
+* [Bootstrap 3 Material Design][material_design]
+* [Stripe， better payment interface][stripe]
 
 
 ***
@@ -76,3 +76,6 @@ Using github-wiki as PKB is aspired by [Designing a Personal Knowledgebase][pkb]
 [py-kivy]: http://kivy.org/#home
 [how_ssl_works]: http://security.stackexchange.com/questions/20803/how-does-ssl-tls-work
 [how_ca_verify]: http://stackoverflow.com/questions/589622/ssl-question-how-does-a-root-ca-verify-a-signature
+[material_design]: https://github.com/FezVrasta/bootstrap-material-design
+[stripe]: https://stripe.com/
+[polymer]: https://www.polymer-project.org/
