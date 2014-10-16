@@ -28,5 +28,6 @@
 
 12. 近两年来，推出了EV Certificate (Extended Validation), 这种证书由一些浏览器和一些CA机构共同推出，旨在给CA Custom提供更高的安全体验，并且给用户带来更多的信用效益。 其实说白了，就是安装这种证书的网站，浏览器会展示一个绿条，非常抢眼和直观，如下图，但是**并没有提高加密**，感觉是浏览器和CA合作圈钱。目前部署了EV Certificate都是财主，Microsoft这样，或者特别强调安全的公司，Paypal等。
 
+![EV Certificate](http://ww4.sinaimg.cn/large/6cb1d10djw1eld4w2tbepj20gx09pjsh.jpg)
 
 [ca_rec]: https://www.sslshopper.com/certificate-authority-reviews.html
