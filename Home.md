@@ -40,6 +40,7 @@ Welcome to Kris' personal knowledge base (PKB).
 * ssh & sshrc
 * Useful tools
 * CmdLine tips
+* [[Basic Server Ops]]
 
 ## Networking
 * "Http 权威指南"
