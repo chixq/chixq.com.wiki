@@ -24,7 +24,7 @@
 
 10. CA 机构又很多，主流的Verisign，Digicert，Godaddy，购买证书价格也不同，比如最贵的是Verisign，单从本质上来说，**加密效果是一样的**，Verisign只是做的比较早，认可度高。
 
-11. 但是有些新兴的CA，OS和浏览器并不（来得及）认可，所以会导致浏览器告警，要注意。[[这里 | ca_rec]]有个Custom Reviews Charts，根据网站的描述，可信度还是很高的。
+11. 但是有些新兴的CA，OS和浏览器并不（来得及）认可，所以会导致浏览器告警，要注意。[这里][ca_rec]有个Custom Reviews Charts，根据网站的描述，可信度还是很高的。
 
 12. 近两年来，推出了EV Certificate (Extended Validation), 这种证书由一些浏览器和一些CA机构共同推出，旨在给CA Custom提供更高的安全体验，并且给用户带来更多的信用效益。 其实说白了，就是安装这种证书的网站，浏览器会展示一个绿条，非常抢眼和直观，如下图，但是**并没有提高加密**，感觉是浏览器和CA合作圈钱。目前部署了EV Certificate都是财主，Microsoft这样，或者特别强调安全的公司，Paypal等。
 
