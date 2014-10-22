@@ -47,7 +47,7 @@ Welcome to Kris' personal knowledge base (PKB).
 * SSL
   - [[SSL and CA]]
   - [How does SSL/TLS work?][how_ssl_works]
-  - [How does a ROOT CA verify a signature][how_ca_verify ]
+  - [How does a ROOT CA verify a signature][how_ca_verify]
 
 ## Nginx
 * Load balance on Https
