@@ -30,6 +30,9 @@ Welcome to Kris' personal knowledge base (PKB).
 * [Python GUI framework -- kivy][py-kivy]
 * Turn you python CLI into GUI [link][py-cli2gui]
 
+## Framework
+* Django
+    - [Set up content, understand Django urls, templates and apps][startup-django]
 ## Linux
 * Vim
   - [Learn Vim Progressively][learnvim]
@@ -89,3 +92,5 @@ Using github-wiki as PKB is aspired by [Designing a Personal Knowledgebase][pkb]
 [unicode-ios]: http://objccn.io/issue-9-1/
 [ascii-unicode-utf8]: http://www.ruanyifeng.com/blog/2007/10/ascii_unicode_and_utf-8.html
 [utf8-history]: https://www.cl.cam.ac.uk/~mgk25/ucs/utf-8-history.txt
+
+[startup-django]: http://www.webforefront.com/django/setupdjangocontent.html
