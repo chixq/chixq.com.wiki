@@ -30,9 +30,10 @@ Welcome to Kris' personal knowledge base (PKB).
 * [Python GUI framework -- kivy][py-kivy]
 * Turn you python CLI into GUI [link][py-cli2gui]
 
-## Framework
+## Web-Framework
 * Django
     - [Set up content, understand Django urls, templates and apps][startup-django]
+
 ## Linux
 * Vim
   - [Learn Vim Progressively][learnvim]
