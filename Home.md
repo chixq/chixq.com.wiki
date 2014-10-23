@@ -60,6 +60,11 @@ Welcome to Kris' personal knowledge base (PKB).
 * [Bootstrap 3 Material Design][material_design]
 * [Stripe， better payment interface][stripe]
 
+## Misc (not cataloged)
+* Unicode/UTF-8
+  - [Unicode in iOS development][unicode-ios]
+  - [ASCII，Unicode和UTF-8 by Ruanyifeng][ascii-unicode-utf8]
+  - [UTF-8 History][utf8-history]
 
 ***
 I am a junior researcher at Samsung Research Centre, my work covers mainly on DevOps, Intelligence Computing platform, Continuous Integration and some relevant technology.
@@ -80,3 +85,7 @@ Using github-wiki as PKB is aspired by [Designing a Personal Knowledgebase][pkb]
 [material_design]: https://github.com/FezVrasta/bootstrap-material-design
 [stripe]: https://stripe.com/
 [polymer]: https://www.polymer-project.org/
+
+[unicode-ios]: http://objccn.io/issue-9-1/
+[ascii-unicode-utf8]: http://www.ruanyifeng.com/blog/2007/10/ascii_unicode_and_utf-8.html
+[utf8-history]: https://www.cl.cam.ac.uk/~mgk25/ucs/utf-8-history.txt
