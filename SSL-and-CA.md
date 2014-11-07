@@ -1,6 +1,6 @@
 1. SSL 是一种加密技术，最早由Netscape公司提出，后来公开的版本为SSL v3.0。
 
-2. TSL 是SSL后续技术，或称SSL v3.1， TSL v1.1 == SSL v3.2， TSL v1.2 == SSL v3.3。
+2. TLS 是SSL后续技术，或称SSL v3.1， TLS v1.1 == SSL v3.2， TLS v1.2 == SSL v3.3。
 
 3. SSLoverHTTP（HTTPs） 主要是防止 eavesdropping（窃听）, data tampering（篡改）, or message forgery（伪造）。
 
