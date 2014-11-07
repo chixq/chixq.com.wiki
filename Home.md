@@ -19,6 +19,10 @@ Welcome to Kris' personal knowledge base (PKB).
   - openTBTD
 * Heroku
   - [Heroku API Design Guide][rest-api]
+* Docker
+* Hadoop
+  - How to setup multi-node hadoop cluster(2.2.0 MapR)
+
 
 ## Architecture and Methodology
 * [12-Factor][12-factor-eng]
@@ -31,7 +35,6 @@ Welcome to Kris' personal knowledge base (PKB).
 * A video cut lib [link][py-cut]
 * iPython
 * vagrant
-* Docker
 * [Automatic XSD validation][py-xml]
 * [Python GUI framework -- kivy][py-kivy]
 * Turn you python CLI into GUI [link][py-cli2gui]
