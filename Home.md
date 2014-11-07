@@ -24,6 +24,8 @@ Welcome to Kris' personal knowledge base (PKB).
 * [12-Factor][12-factor-eng]
 * [12-Factor 中文翻译][12-factor-chn]
 * [Shared nothing architecture][shared_nothing]
+
+
 ## Python
 * [argparse][py-arg]
 * A video cut lib [link][py-cut]
