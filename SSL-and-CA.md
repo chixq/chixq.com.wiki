@@ -13,8 +13,8 @@
 ***
 
 7. CA Issue 过程简单来说：
-  - 1. 自己通过keytool（java）或 openssl工具生成Keypair，以Openssl举例，会生成一个.csr(公钥)，一个.key(私钥)。
-  - 2. 把.csr(私钥)提交给CA，等待CA认证。
+  - 1. 自己通过keytool（java）或 openssl工具生成Keypair，以Openssl举例，会生成一个.csr(公钥req)，一个.key(私钥)。
+  - 2. 把.csr(公钥req)提交给CA，等待CA认证。
   - 3. 只要能证明域名是自己的，不涉及违法，政府和phising等，CA会很快通过，并给你一个证书(.pem)，证书包含公钥和CA认证信息等。
   - 4. Server只需要按照不同的容器（Tomcat，Nginx）安装证书和私钥。
 
