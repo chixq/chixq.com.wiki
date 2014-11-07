@@ -20,6 +20,10 @@ Welcome to Kris' personal knowledge base (PKB).
 * Heroku
   - [Heroku API Design Guide][rest-api]
 
+## Architecture and Methodology
+* [12-Factor][12-factor-eng]
+* [12-Factor 中文翻译][12-factor-chn]
+* [Shared nothing architecture][shared_nothing]
 ## Python
 * [argparse][py-arg]
 * A video cut lib [link][py-cut]
@@ -95,3 +99,7 @@ Using github-wiki as PKB is aspired by [Designing a Personal Knowledgebase][pkb]
 [utf8-history]: https://www.cl.cam.ac.uk/~mgk25/ucs/utf-8-history.txt
 
 [startup-django]: http://www.webforefront.com/django/setupdjangocontent.html
+
+[12-factor-eng]:http://12factor.net
+[12-factor-chn]:http://chixq.com/articles/12-factor-app
+[shared_nothing]:https://en.wikipedia.org/wiki/Shared_nothing_architecture
