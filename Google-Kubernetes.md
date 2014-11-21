@@ -16,5 +16,7 @@ Kubernetes is an open source implementation of container cluster management.
 
 **StartingGuide (AWS EC2)**:https://github.com/GoogleCloudPlatform/kubernetes/blob/master/docs/getting-started-guides/aws-coreos.md#configure-the-kubecfg-ssh-tunnel 
 
-**StartingGuide (Chinese)**: The guide above is too old with many hidden traps, Please refer to this one.
+**StartingGuide (Chinese)**: 
+
+The guide above is too old with many hidden traps, Please refer to this one.
 http://chixq.com/articles/kubernetes
