@@ -20,6 +20,11 @@ Welcome to Kris' personal knowledge base (PKB).
 * Heroku
   - [Heroku API Design Guide][rest-api]
 * Docker
+  - [[Google Kubernetes]]
+  - [Microsoft Kubernetes Visualizer][ms-visualizer]
+  - [Docker & Kubernetes on Apache Hadoop YARN][google-docker-kubernetes-hadoop]
+  - [Kubernetes-Yarn][kubernetes-yarn]
+  - [Multi-node Hadoop cluster on Docker][multi-node-hadoop-docker]
 * Hadoop
   - How to setup multi-node hadoop cluster(2.2.0 MapR)
 
@@ -44,6 +49,9 @@ Welcome to Kris' personal knowledge base (PKB).
     - [Set up content, understand Django urls, templates and apps][startup-django]
 
 ## Linux
+* CoreOS
+  - [CoreOS etcd][core-etcd]
+  - [Getting Started with etcd][gettingstart-etcd]
 * Vim
   - [Learn Vim Progressively][learnvim]
   - Vim vundle plugin management
@@ -108,3 +116,9 @@ Using github-wiki as PKB is inspired by [Designing a Personal Knowledgebase][pkb
 [12-factor-eng]:http://12factor.net
 [12-factor-chn]:http://chixq.com/articles/12-factor-app
 [shared_nothing]:https://en.wikipedia.org/wiki/Shared_nothing_architecture
+
+[google-docker-kubernetes-hadoop]:https://docs.google.com/document/d/1R3QJxmrhZXaf9H5xnIdLvQnJvusps8HM-G6sZkFN4nQ/pub
+[kubernetes-yarn]:http://hortonworks.com/blog/docker-kubernetes-apache-hadoop-yarn/
+[core-etcd]:https://github.com/coreos/etcd
+[gettingstart-etcd]:https://coreos.com/docs/distributed-configuration/getting-started-with-etcd/
+[multi-node-hadoop-docker]:http://blog.sequenceiq.com/blog/2014/06/19/multinode-hadoop-cluster-on-docker/
