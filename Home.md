@@ -91,7 +91,7 @@ Welcome to Kris' personal knowledge base (PKB).
   - [UTF-8 History][utf8-history]
 
 ***
-I am a [Sensitive Data], my work covers mainly on DevOps, Intelligence Computing platform, Continuous Integration and some relevant technology.
+I am a junior researcher @ Samsung, my work covers mainly on DevOps, Intelligence Computing Platform, Continuous Integration and some relevant technology.
 
 Using github-wiki as PKB is inspired by [Designing a Personal Knowledgebase][pkb]
 
