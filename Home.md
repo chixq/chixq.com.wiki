@@ -54,6 +54,7 @@ Welcome to Kris' personal knowledge base (PKB).
 * CoreOS
   - [CoreOS etcd][core-etcd]
   - [Getting Started with etcd][gettingstart-etcd]
+  - [CoreOS flannel][core-flannel]
 * Vim
   - [Learn Vim Progressively][learnvim]
   - Vim vundle plugin management
@@ -127,3 +128,4 @@ Using github-wiki as PKB is inspired by [Designing a Personal Knowledgebase][pkb
 [ms-visualizer]:https://github.com/Azure/azure-kubernetes-visualizer
 [hadoop-ubuntu]:http://codesfusion.blogspot.sg/2013/10/setup-hadoop-2x-220-on-ubuntu.html?m=1
 [hadoop-centos]:http://raseshmori.wordpress.com/2012/10/14/install-hadoop-nextgen-yarn-multi-node-cluster/
+[core-flannel]:https://github.com/coreos/flannel#flannel
