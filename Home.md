@@ -26,7 +26,9 @@ Welcome to Kris' personal knowledge base (PKB).
   - [Kubernetes-Yarn][kubernetes-yarn]
   - [Multi-node Hadoop cluster on Docker][multi-node-hadoop-docker]
 * Hadoop
-  - How to setup multi-node hadoop cluster(2.2.0 MapR)
+  - How to setup multi-node hadoop cluster(2.2.0)
+    + [Ubuntu][hadoop-ubuntu]
+    + [CentOS][hadoop-centos]
 
 
 ## Architecture and Methodology
@@ -122,3 +124,6 @@ Using github-wiki as PKB is inspired by [Designing a Personal Knowledgebase][pkb
 [core-etcd]:https://github.com/coreos/etcd
 [gettingstart-etcd]:https://coreos.com/docs/distributed-configuration/getting-started-with-etcd/
 [multi-node-hadoop-docker]:http://blog.sequenceiq.com/blog/2014/06/19/multinode-hadoop-cluster-on-docker/
+[ms-visualizer]:https://github.com/Azure/azure-kubernetes-visualizer
+[hadoop-ubuntu]:http://codesfusion.blogspot.sg/2013/10/setup-hadoop-2x-220-on-ubuntu.html?m=1
+[hadoop-centos]:http://raseshmori.wordpress.com/2012/10/14/install-hadoop-nextgen-yarn-multi-node-cluster/
