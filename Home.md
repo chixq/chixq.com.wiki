@@ -106,6 +106,7 @@ Welcome to Kris' personal knowledge base (PKB).
   - [Unicode in iOS development][unicode-ios]
   - [ASCII，Unicode和UTF-8 by Ruanyifeng][ascii-unicode-utf8]
   - [UTF-8 History][utf8-history]
+* [Write the Docs][writethedocs]
 
 ***
 I am a junior researcher @ Samsung, my work covers mainly on DevOps, Intelligence Computing Platform, Continuous Integration and some relevant technology.
@@ -146,3 +147,4 @@ Using github-wiki as PKB is inspired by [Designing a Personal Knowledgebase][pkb
 [hadoop-ubuntu]:http://codesfusion.blogspot.sg/2013/10/setup-hadoop-2x-220-on-ubuntu.html?m=1
 [hadoop-centos]:http://raseshmori.wordpress.com/2012/10/14/install-hadoop-nextgen-yarn-multi-node-cluster/
 [core-flannel]:https://github.com/coreos/flannel#flannel
+[writethedocs]:http://docs.writethedocs.org/
