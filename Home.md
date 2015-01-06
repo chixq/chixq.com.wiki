@@ -16,6 +16,8 @@ Welcome to Kris' personal knowledge base (PKB).
   - graphite
   - kafka + zookeeper
   - elastic search
+      + [exploringelasticsearch.com][http://exploringelasticsearch.com/]
+      + [elasticsearch-gmail][https://github.com/oliver006/elasticsearch-gmail]
   - openTBTD
 * Heroku
   - [Heroku API Design Guide][rest-api]
