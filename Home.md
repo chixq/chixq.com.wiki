@@ -112,7 +112,7 @@ Welcome to Kris' personal knowledge base (PKB).
 * [Google polymer][polymer]
 * [Bootstrap 3 Material Design][material_design]
 * [Stripe， better payment interface][stripe]
-
+* [Foundation | http://foundation.zurb.com/index.html]
 ## Misc (not cataloged)
 * Unicode/UTF-8
   - [Unicode in iOS development][unicode-ios]
