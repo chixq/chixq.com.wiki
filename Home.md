@@ -31,6 +31,7 @@ Welcome to Kris' personal knowledge base (PKB).
   - How to setup multi-node hadoop cluster(2.2.0)
     + [Ubuntu][hadoop-ubuntu]
     + [CentOS][hadoop-centos]
+  - [[OneFS vs HDFS|https://community.emc.com/docs/DOC-41241]]
 
 
 ## Architecture and Methodology
