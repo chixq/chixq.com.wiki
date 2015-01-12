@@ -1,4 +1,4 @@
-Welcome to Kris' personal knowledge base (PKB).
+Welcome to Kris' personal knowledge base (PKB). http://chixq.com
 ## DevOps
 * Openstack
   - [Finding Your Way Around The OpenStack Ecosystem: 10 Names To Know][10openstack]
